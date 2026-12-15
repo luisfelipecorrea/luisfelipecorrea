@@ -90,12 +90,3 @@ Estudo **Análise e Desenvolvimento de Sistemas na PUCPR** e estou sempre buscan
 | [checkpoint-aiops-playcatch](https://github.com/luisfelipecorrea/checkpoint-aiops-playcatch) | Auditoria de alertas, investigação de incidentes e observabilidade |
 | [dashboard-operacoes](https://github.com/luisfelipecorrea/dashboard-operacoes) | Dashboard de operações |
 | [legenda-ao-vivo](https://github.com/luisfelipecorrea/legenda-ao-vivo) | Legenda ao vivo EN → PT-BR para chamadas |
-
-<div align="center">
-
-## 📊 Estatísticas
-
-![Stats](https://github-readme-stats.vercel.app/api?username=luisfelipecorrea&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luisfelipecorrea&layout=compact&theme=github_dark&hide_border=true&locale=pt-br)
-
-</div>
