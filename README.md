@@ -15,7 +15,7 @@
 
 **Analista de Infraestrutura N3** | Blue Team · Wazuh/SIEM · FortiGate · Redes · Sysadmin · Cloud | Estudante de Engenharia de IA aplicada à Infraestrutura e Segurança
 
-Atuo como ponto de escalonamento **N3** em ambientes corporativos críticos, com vivência do N1 ao N3. Mantenho servidores, redes e serviços **disponíveis, seguros e monitorados**, da análise do incidente à causa raiz e à solução definitiva.
+Sou o **N3** da operação: recebo os incidentes escalonados pelo N1 e N2 em ambientes corporativos críticos, e tenho vivência em todos os níveis, do N1 ao N3. Mantenho servidores, redes e serviços **disponíveis, seguros e monitorados**, da análise do incidente à causa raiz e à solução definitiva.
 
 No dia a dia administro o **datacenter on-premise** e o **ambiente em cloud**, cuidando de firewalls **FortiGate**, switches **Cisco, HPE e Dell**, **Linux, Windows Server e Proxmox**, além de projetos de expansão e migração com documentação e padronização.
 
